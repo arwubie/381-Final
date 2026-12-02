@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "sampling": "One shard uniformly selected per month, sequential random.Random(42) draws; not an event or session random sample.",
+  "files": [
+    {
+      "path": "20230701/000000000327.parquet",
+      "revision": "dd2b3c6f6f19d4814bb839ee6e8ab41926a14343",
+      "bytes": 65950861,
+      "sha256": "12dfc5ec597450a817398b2bf377f1aa27f935b0720b282895d9c7f1e8b5b93a",
+      "url": "https://huggingface.co/datasets/mercari-us/merrec/resolve/dd2b3c6f6f19d4814bb839ee6e8ab41926a14343/20230701/000000000327.parquet",
+      "month_shard_count": 359
+    },
+    {
+      "path": "20230801/000000000057.parquet",
+      "revision": "dd2b3c6f6f19d4814bb839ee6e8ab41926a14343",
+      "bytes": 68133446,
+      "sha256": "960a7b96c953e48a3480727949089056b2edfba100daea61cda808f7fb2e85be",
+      "url": "https://huggingface.co/datasets/mercari-us/merrec/resolve/dd2b3c6f6f19d4814bb839ee6e8ab41926a14343/20230801/000000000057.parquet",
+      "month_shard_count": 386
+    },
+    {
+      "path": "20230901/000000000012.parquet",
+      "revision": "dd2b3c6f6f19d4814bb839ee6e8ab41926a14343",
+      "bytes": 73482859,
+      "sha256": "54275b9d1415c4d4ecd003c12807b81cf395f22ca74215d3069a91c2e3756e1f",
+      "url": "https://huggingface.co/datasets/mercari-us/merrec/resolve/dd2b3c6f6f19d4814bb839ee6e8ab41926a14343/20230901/000000000012.parquet",
+      "month_shard_count": 380
+    }
+  ]
+}
