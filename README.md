@@ -1,6 +1,6 @@
 # Understanding and Predicting Flight Delays
 
-CSCI-UA 381 final project by Adelyn Li and Xingye Chen. Explores flight delay patterns, compares airlines and routes, and predicts arrival delays using statistical analysis and machine learning.
+CSCI-UA381 final project by Adelyn Li and Xingye Chen. Explores flight delay patterns, compares airlines and routes, and predicts arrival delays using statistical analysis and machine learning.
 
 ## Overview
 
