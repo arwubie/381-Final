@@ -13,27 +13,23 @@ A flight is classified as delayed when it arrives **15 minutes or more late**. M
 
 ## Getting started
 
-Download the [Kaggle flight delay sample](https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023/data) and extract `flights_sample_3m.csv` into this directory. The CSV is excluded from Git.
+Open the [Kaggle dataset page](https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023/data), click **Download**, and extract `flights_sample_3m.csv` beside the final notebook. The analysis uses the 3-million-row sample. The local CSV is ignored by Git.
 
-Install the dependencies in a Python environment:
-
-```bash
-python -m pip install jupyterlab pandas numpy matplotlib seaborn scipy statsmodels "scikit-learn>=1.8" xgboost threadpoolctl ipywidgets
-```
-
-On macOS, XGBoost also requires `brew install libomp`.
-
-Launch Jupyter from this directory:
+From this directory, create a fresh environment with Python 3.13, the version used for the saved run. On macOS, install the OpenMP runtime with `brew install libomp` if needed by XGBoost.
 
 ```bash
-jupyter lab Flight_Delay_Analysis_and_Prediction_Final.ipynb
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m jupyterlab Flight_Delay_Analysis_and_Prediction_Final.ipynb
 ```
 
-Run the cells in order. The final interactive section requires the earlier data preparation and model training cells to finish first. Loading the dataset and fitting models may take time and substantial memory.
+In JupyterLab, choose **Kernel → Restart Kernel and Run All Cells**. Loading the dataset and fitting models can take several minutes. The notebook uses the fixed seed `381` for sampling, bootstrapping, and models that use randomness.
 
 ## Files
 
 - `Flight_Delay_Analysis_and_Prediction_Final.ipynb` — executed report, static example and interactive comparison.
+- `requirements.txt` — Python dependencies for the notebook.
 - `Flight_Delay_Analysis_and_Prediction.ipynb` and `Flight_Delay_Analysis_and_Prediction_Revised.ipynb` — earlier drafts.
 - `Flight_Delay_Analysis_and_Prediction_ver*.ipynb` — versioned notebooks.
 - `Final project CS-381.pdf` — project proposal.
